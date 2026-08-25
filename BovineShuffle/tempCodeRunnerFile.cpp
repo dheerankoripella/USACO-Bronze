@@ -1,0 +1,1 @@
+empty[positions[i]] = nums[i];

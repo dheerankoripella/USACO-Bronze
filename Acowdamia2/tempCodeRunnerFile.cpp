@@ -1,0 +1,1 @@
+                    choices[newOnes[c]][idx]='0';
